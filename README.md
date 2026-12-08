@@ -3,4 +3,4 @@ Journeys is a simple plugin that helps you organize everything you want to learn
 
 Instructions: Extract ZIP and paste files into your obsdian's plugin folder.
 
-ENjoy :]
+Enjoy :]
